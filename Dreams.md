@@ -18,9 +18,15 @@ Niles could not recognize the voice until the figure turns. He is looking at a v
 
 ### Brokk Runehammer
 
-Brokk stands beneath an unfinished Astral sky. Far away, vast hands work among countless shining patterns. The dream fractures into glimpses of stone halls and ringing hammers, then towering figures whose markings glow across their skin. Two figures clash. The image breaks before the consequences can be seen clearly.
+Brokk stands beneath an Astral sky that looks unfinished. Far away, vast hands move through the dark, arranging countless shining patterns. Some resemble bodies; others suggest memories, souls, and possibilities. None of them is alive. The hands shape something Brokk cannot see in full, and the scene breaks apart.
 
-Silence follows. Lights flare among the patterns, and runes bloom across unfamiliar bodies. Brokk looks down at his own markings as they glow. A hammer strikes once in the dark, and he wakes with its echo in his bones.
+He walks through deep stone halls filled with the sound of hammers. Their workers have magnificent beards and the easy confidence of people who know their craft. Then the halls give way to towering figures whose skin bears glowing markings, as natural to them as the lines of their hands. For a moment, Brokk sees both peoples standing together.
+
+Two champions clash with a force that makes the Astral shudder. One falls. The other rises, surrounded by light that continues to change long after the fight has ended. Brokk reaches toward the scene, but it slips away. The stone halls fall silent. Later, the towering figures disappear too. He sees flashes of anger, grief, and hands moving behind veils, but the dream will not tell him whose hands they are or why either people is gone.
+
+In the silence, the shining patterns flare again. Two sets of lines meet and change. Across many distant places, people who had not stood together begin to bear the same glowing marks. Brokk catches glimpses of beards, tools, great height, and runes that seem to have been there all along. He cannot tell whether he is watching a memory, a warning, or something else.
+
+He looks down. The markings on his own body shine in answer. A hammer strikes once in the dark, and Brokk wakes with its echo still in his bones.
 
 ### Shavi
 
