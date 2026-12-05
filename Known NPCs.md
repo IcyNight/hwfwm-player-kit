@@ -98,7 +98,7 @@ Keith told the party that Beth Geller is his mother.
 
 | Field | Known Information |
 |---|---|
-| Team | Players Team |
+| Team | The Default Team |
 | Rank | Low Bronze |
 | Essences | Noble + Glory + Resolve |
 | Confluence | Warden |
@@ -111,7 +111,7 @@ During Session 03, Thadwick spoke privately with Niles and began accepting that 
 
 | Field | Known Information |
 |---|---|
-| Team | Players Team |
+| Team | The Default Team |
 | Race | Elf |
 | Confluence | Fortress |
 | Essences | Life + Shield + Might |
@@ -168,6 +168,8 @@ Vilastromoz told Shavi that the blind stranger who gave him the drugs was the Ma
 
 Albert works at the Adventurers Association front desk. He escorted the party to a waiting room and contacted Esbeth when they brought Arthur's body in Session 06.
 
+In Session 07 he brought the party the Baxter investigation request and directed them to Ebenezar McCoy. The party chose its own name during his visit.
+
 ## Carlos Quilido
 
 Carlos is a priest at Greenstone's Church of Healer. He helped Steve after Steve's first prophetic dream and marking by Light and Knowledge. In Session 06 he recognized Steve's "Light Bringer" inscription as Akashic, the language of the gods, but did not know its purpose.
@@ -190,3 +192,17 @@ Jenny uses a Murloc King monster core, and each use visibly damages her body.
 The party released Minaga from the locked metal box in Session 06. He told them he had been trapped for exactly 1,347 years.
 
 The party agreed to let him travel in their Bag of Holding. His nature and the circumstances of his confinement remain unknown to them.
+
+In Session 07 Minaga displayed an apparent Bag-man corpse that Lucky Luke exposed as an illusion. Minaga claimed he had killed thousands of Bag-men; Luke confirmed Bag-men had existed and that Minaga was not one. Minaga also brought the carnivorous plant to Ron, who felt a similarity to his Chimera confluence.
+
+## Team Meta
+
+The party met Dockk, Clyde Barrows, Joan Arcs, and Lucky Luke during the Session 07 celebration. Clyde said they came to pay respects and conduct other business but did not explain either purpose. He said their last adventure eradicated a twisted Cult of the Reaper.
+
+## Richard Mercer
+
+Richard revealed he is Thadwick's father and the Duke of Greenstone. He heard Brokk speak fondly of Thadwick at the festival.
+
+## Ebenezar McCoy
+
+McCoy, a Magic Association representative, commissioned the Default Team to investigate Harold Baxter's murder for 50 gp per player character upon completion. The case is still open and the reward unpaid.

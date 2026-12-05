@@ -1,5 +1,7 @@
 # Party Inventory
 
+**Session 07:** Shavi personally donated 1,000 gp to the Church of Light. His emergency healing coupon was later spent in full on Brokk's resurrection. Brokk possesses the magical ammunition-loading mechanism blueprint; Thadwick carries the weapon Brokk made for him. Kenny's knife and journal were discovered, but their current custodians were not recorded. The arena meteor and Binder's address were not acquired; McCoy's 50 gp-per-PC investigation reward is unpaid. The shared gold figure below is the last recorded balance, not a recalculated post-session amount.
+
 Shared party inventory and expedition resources.
 
 Individual characters also retain the items they received when creating their characters. Those starting items are not itemized here yet.
@@ -51,7 +53,7 @@ Individual characters have the items they received when creating their character
 | Green Crystal | 1 | Formerly the White Crystal Shard from the trade with Balthazar. Vilastromoz infused it with poison, turning it green. When Brokk creates an item using this crystal, the item's damage type will be purely poison. |
 | Bronze Spirit Coin | 6 | Found after the Jenny fight and first long rest in Session 05; unused. |
 | Arthur's research notes | 1 collection | Found in Arthur's hidden laboratory. |
-| Monster parts | 10 | Found in Arthur's hidden laboratory. |
+| Monster parts | Uncounted after Session 07 | Ten were found in Arthur's hidden laboratory. Minaga brought some out for Ron; the amount and current shared balance were not recorded. |
 | Hollow monster core | 3 | Empty cores with no set magic type and no rank; found in Arthur's hidden laboratory. |
 | Poison vials | 5 | Found in Arthur's hidden laboratory; contents and effects not further specified. |
 

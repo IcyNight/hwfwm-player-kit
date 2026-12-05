@@ -2,11 +2,11 @@
 
 ## Party Team
 
-Official name: Not decided yet.
+Official name: The Default Team (chosen during Session 07).
 
 Current Rank: Low Bronze.
 
-Association status: One-star adventuring party, eligible for party-specific commissions after completing the Thundercrest Spire quest in Session 06. Neil and Thadwick had not rejoined the group by the end of that session.
+Association status: One-star adventuring party, eligible for party-specific commissions after completing the Thundercrest Spire quest in Session 06. The party chose its official name after Albert brought its next commission in Session 07.
 
 ## Members
 
@@ -23,7 +23,7 @@ Association status: One-star adventuring party, eligible for party-specific comm
 |---|---|---|---:|---|
 | Niles | Traveler | Clockwork Soul Sorcerer | 5 | Low Bronze |
 | Steve | Human | Oath of Devotion Paladin | 5 | Low Bronze |
-| Brokk Runehammer | Runic | Rune Knight Fighter | 5 | Low Bronze |
+| Brokk Runehammer | Runic | Rune Knight Fighter / Paladin (level distribution unrecorded) | 5 (last confirmed) | Low Bronze |
 | Shavi | Traveler | Swashbuckler Rogue | 5 | Low Bronze |
 
 ## Player Confluences
@@ -269,4 +269,4 @@ As a reaction, reduce damage from an incoming projectile targeting Thadwick or a
 ## Shared Notes
 
 - The party is currently recognized as Low Bronze.
-- The team has not chosen an official name yet.
+- The party chose The Default Team as its official name in Session 07.
