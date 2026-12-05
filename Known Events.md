@@ -134,20 +134,42 @@ The Team Nebula versus Team Royal exhibition concluded. Steve collected 1,050 gp
 
 ## Session 07
 
+### On the Way to the Church
+
 On the way to the Church of Light, Niles and Steve heard Donald Walker arguing with Sargent Quacks over another cabbage. Niles gave them 10 gp to buy cabbages. Quacks quacked at Niles; Steve used Speak with Animals and heard Quacks call everyone slaves and demand tasks. The two continued toward the church. The scene then shifted to Brokk and Dockk.
+
+### Team Meta
 
 Brokk met Dockk of Team Meta, explained his proposed Order of Craftsmen, and gave him a coupon that doubles as an invitation and an offer to craft a weapon free if Dockk supplies the materials. He gave an equivalent coupon to a Lionid carpenter associated with Fool's Gold Smithy. Neither has joined the Order.
 
 Clyde stole from Shavi and Vinny. Shavi noticed and confronted him; Clyde returned Shavi's money tenfold but did not compensate Vinny, urging him to stay vigilant. Shavi won their drinking game, then vomited on Vinny after a celebratory drink once the game was over. Vinny said he enjoys life since meeting Shavi. Clyde said Team Meta's previous adventure destroyed a twisted Cult of the Reaper and that the team came to Greenstone to pay respects and conduct other business, without giving details.
 
+### Church of Light
+
 At the Church of Light, Bi Di laughed at Joan Arcs's vulgar argument with the clergy. Steve used his aura successfully, despite disadvantage, to calm most of them. Joan's prayer showed her sincere faith, and the party accepted her. She told Steve that gods may disagree and mortals do not always see the larger picture. Lucky Luke confirmed Bag-men had existed and that Minaga was not one, then dispelled the apparent Bag-man corpse Minaga had presented as an illusion. Minaga claimed to have killed thousands of Bag-men. He brought monster parts and the carnivorous plant from the bag; Ron felt a similarity between the plant and his Chimera confluence. Brokk studied Luke's magical ammunition-loading glove and made a blueprint of its underlying mechanism that can be adapted to different ranks.
+
+### Festival
 
 Shavi donated 1,000 gp to the Church of Light and received an emergency healing coupon. Neil rejoined the party and described his family's tradition of gathering after each monster wave. Richard Mercer learned how fondly Brokk spoke of Thadwick and revealed that he is Thadwick's father and the Duke of Greenstone. They did not play the planned drinking game. Thadwick returned from an enlightening talk with Bella, more confident and carrying the weapon Brokk had made for him. His Bard transition was complete.
 
-After the festival, the party encountered the Magistrate on a quiet street. He delivered his warning, left joints behind, and departed. The party smoked the joints and saw the primordial vision. They woke refreshed in their rooms the next morning, not knowing how they got there.
+### The Magistrate and the Vision
 
-Albert brought a commission. When someone answered, "We are the default team," the party adopted **The Default Team** as its official name. McCoy at the Magic Association commissioned them to investigate Harold Baxter's murder for 50 gp per PC upon completion. They interviewed Suzan, learned from a drunken witness about an object thrown into the water channel, and met a strange woman there with a cat named Sylvester. Niles's Speak with Animals drew only "Meow" from the cat. The woman ate an apparently rotten apple and offered some to Brokk; it tasted delicious. Niles found Kenny's engraved knife in the water.
+After the festival, the party met the Magistrate on a quiet street. At first he seemed like a drunken old man, singing as he walked. When recognized, his manner became serious. He warned that dark times were coming and that events unknown to the people of Pallimustus were already unfolding. Looking toward Steve despite his blindness, he acknowledged Steve's earlier warnings, said they covered only part of what was happening, and admitted things were worse than he had been led to believe. He stepped backward through a portal that appeared behind him. As it closed, the party heard a whale's call.
 
-At the Drunken Heidel, staff described Kenny's gambling and loans and gave the party his address. The Default Team forced entry to his apartment and found his body and journal. The investigation is not yet complete. The party sent accompanying NPCs except Neil and Thadwick to the former cult hideout through the botanical-gardens teleporter, asking them to develop it as a headquarters. No renovation is confirmed complete.
+The Magistrate left a box of joints without an explanation. The party smoked them. In the vision, they first saw nothing, then an incomprehensibly vast being compress itself until it exploded, dividing existence into Reality and the True Void. A Beast arose in Reality, and a Woman arose in the True Void. Reality gradually gave the Beast emotions and intelligence while the True Void changed the Woman. She sent creatures against Reality; the Beast fought them. At last, the Beast divided himself, creating the Great Astral Beings. What remained of him changed in one continuous motion into a form the party could recognize as Oras. The vision supplied no names for the first being or the Woman and no explanation of their motives.
+
+The party woke refreshed in their rooms the next morning, with their accompanying friends, not knowing how they got to bed.
+
+### The Baxter Investigation
+
+Albert brought a commission. When someone answered, "We are the default team," the party adopted **The Default Team** as its official name. McCoy at the Magic Association said unusual magic had been found at Harold Baxter's murder scene and asked the party to investigate for 50 gp per player character upon completion.
+
+Suzan Baxter told them about break-ins at the bakery, Harold's promise to protect it, and his monthly withdrawals. A drunken street witness said he had seen someone throw something into the water channel on the night of the murder. By the channel, the party encountered a strange woman Shavi had met before and her cat, Sylvester. Niles's Speak with Animals drew only "Meow" from the cat. The woman ate an apparently rotten apple and offered some to Brokk; it tasted delicious. She complained that the thrown object had nearly hit her. Niles found a knife in the water engraved with **Kenny Budlek** and **Drunken Heidel**.
+
+At the Drunken Heidel, the barman described Kenny's gambling losses and loans. A hostess gave the party his address. The Default Team forced entry to Kenny's apartment and found his body and journal. In it, Kenny confessed to killing Harold after a man known at the underground arena as **The Binder** ordered him to do so. He described his debts, his refusal, and the pain that followed. The investigation is not yet complete.
+
+The party sent accompanying NPCs except Neil and Thadwick to the former cult hideout through the botanical-gardens teleporter, asking them to develop it as a headquarters. No renovation is confirmed complete.
+
+### Arena and Resurrection
 
 At the underground arena, Eliot "The Boss" Reinhardt agreed to a death-match wager between Brokk and his champion. A meteor for crafting and Binder's address depended on Brokk winning. Brokk lost and died. The party used Shavi's emergency healing coupon to resurrect him at the Church of the Healer; it covered the cost. His severed arm was replaced by a newly grown one. Brokk accepted his defeat and the soul scar left by the experience. The meteor and address were not obtained, and McCoy's reward has not yet been paid.

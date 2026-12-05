@@ -9,10 +9,11 @@ Meeting an NPC does not mean the party knows that NPC's essences or confluence u
 | Field | Known Information |
 |---|---|
 | Essences | Magic + Knowledge + Astral |
+| Confluence | Oras |
 
 Clive is known to the party as a knowledgeable magic user and scholar.
 
-His confluence is not listed here because the party does not know it.
+Clive told Niles and Steve about his confluence during Session 06.
 
 ## Esbeth Shivon
 
@@ -72,7 +73,7 @@ Don told the party about the struggle of having banned essences and a banned con
 
 | Field | Known Information |
 |---|---|
-| Team | Team Nabulae |
+| Team | Team Nebula |
 | Rank | Mid Silver |
 | Essences | Might + Vigor + Storm |
 | Confluence | Typhoon |
@@ -107,6 +108,8 @@ Thadwick is a member of the players' team. His confluence theme is noble duty, h
 
 During Session 03, Thadwick spoke privately with Niles and began accepting that Niles is not his enemy.
 
+In Session 07 he returned from a conversation with Bella Mercer carrying the weapon Brokk had made for him. He had completed his transition into Bard.
+
 ## Neil Davone
 
 | Field | Known Information |
@@ -119,6 +122,8 @@ During Session 03, Thadwick spoke privately with Niles and began accepting that 
 Neil is a member of the players' team. His confluence is defensive, protective, and endurance-focused.
 
 Neil is an Elf built like a Human strongman.
+
+In Session 07 he described his family's tradition of gathering after each monster wave to catch up on their lives.
 
 ## Balthazar
 
@@ -199,6 +204,8 @@ In Session 07 Minaga displayed an apparent Bag-man corpse that Lucky Luke expose
 
 The party met Dockk, Clyde Barrows, Joan Arcs, and Lucky Luke during the Session 07 celebration. Clyde said they came to pay respects and conduct other business but did not explain either purpose. He said their last adventure eradicated a twisted Cult of the Reaper.
 
+Brokk explained his proposed Order of Craftsmen to Dockk and offered him an invitation and crafting coupon. Clyde stole from Shavi and Vinny; he returned Shavi's money tenfold when confronted, but did not reimburse Vinny. Joan prayed sincerely at the Church of Light despite her vulgar argument with its clergy. Luke exposed Minaga's apparent Bag-man corpse as an illusion and let Brokk study his magical ammunition-loading glove.
+
 ## Richard Mercer
 
 Richard revealed he is Thadwick's father and the Duke of Greenstone. He heard Brokk speak fondly of Thadwick at the festival.
@@ -210,3 +217,15 @@ McCoy, a Magic Association representative, commissioned the Default Team to inve
 ## Donald Walker and Sargent Quacks
 
 At the start of Session 07, Niles and Steve found Donald arguing with his duck companion Quacks over another cabbage. Niles gave them 10 gp to buy cabbages. When Steve used Speak with Animals, he heard Quacks call everyone slaves and demand tasks. Whether any cabbage was bought is unknown.
+
+## Suzan Baxter
+
+Suzan is Harold Baxter's widow. She told the party about break-ins at their bakery, Harold's promise to protect it, and how he had been withdrawing money each month. She did not know why he was killed.
+
+## Kenny Budlek
+
+The party found Kenny dead in his apartment in Session 07, along with his journal. His confession says he killed Harold Baxter after a man known at the underground arena as **The Binder** ordered it. The journal describes Kenny's gambling debt and the pain he suffered when he refused. Kenny's full account is evidence; the investigation remains open.
+
+## Eliot "The Boss" Reinhardt
+
+Eliot runs the underground arena. He agreed to a death match between Brokk and his champion, with a crafting meteor and The Binder's address on offer if Brokk won. Brokk lost, and Eliot considered the wager finished. The party received neither reward.
