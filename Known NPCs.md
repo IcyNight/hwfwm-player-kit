@@ -206,3 +206,7 @@ Richard revealed he is Thadwick's father and the Duke of Greenstone. He heard Br
 ## Ebenezar McCoy
 
 McCoy, a Magic Association representative, commissioned the Default Team to investigate Harold Baxter's murder for 50 gp per player character upon completion. The case is still open and the reward unpaid.
+
+## Donald Walker and Sargent Quacks
+
+At the start of Session 07, Niles and Steve found Donald arguing with his duck companion Quacks over another cabbage. Niles gave them 10 gp to buy cabbages. When Steve used Speak with Animals, he heard Quacks call everyone slaves and demand tasks. Whether any cabbage was bought is unknown.

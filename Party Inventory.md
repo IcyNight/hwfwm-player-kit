@@ -2,6 +2,8 @@
 
 **Session 07:** Shavi personally donated 1,000 gp to the Church of Light. His emergency healing coupon was later spent in full on Brokk's resurrection. Brokk possesses the magical ammunition-loading mechanism blueprint; Thadwick carries the weapon Brokk made for him. Kenny's knife and journal were discovered, but their current custodians were not recorded. The arena meteor and Binder's address were not acquired; McCoy's 50 gp-per-PC investigation reward is unpaid. The shared gold figure below is the last recorded balance, not a recalculated post-session amount.
 
+Niles personally gave Donald Walker and Quacks **10 gp** for cabbages. No purchase is confirmed, and Niles's current individual balance is not recorded. This does not change the shared gold figure below.
+
 Shared party inventory and expedition resources.
 
 Individual characters also retain the items they received when creating their characters. Those starting items are not itemized here yet.

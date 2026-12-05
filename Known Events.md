@@ -134,6 +134,8 @@ The Team Nebula versus Team Royal exhibition concluded. Steve collected 1,050 gp
 
 ## Session 07
 
+On the way to the Church of Light, Niles and Steve heard Donald Walker arguing with Sargent Quacks over another cabbage. Niles gave them 10 gp to buy cabbages. Quacks quacked at Niles; Steve used Speak with Animals and heard Quacks call everyone slaves and demand tasks. The two continued toward the church. The scene then shifted to Brokk and Dockk.
+
 Brokk met Dockk of Team Meta, explained his proposed Order of Craftsmen, and gave him a coupon that doubles as an invitation and an offer to craft a weapon free if Dockk supplies the materials. He gave an equivalent coupon to a Lionid carpenter associated with Fool's Gold Smithy. Neither has joined the Order.
 
 Clyde stole from Shavi and Vinny. Shavi noticed and confronted him; Clyde returned Shavi's money tenfold but did not compensate Vinny, urging him to stay vigilant. Shavi won their drinking game, then vomited on Vinny after a celebratory drink once the game was over. Vinny said he enjoys life since meeting Shavi. Clyde said Team Meta's previous adventure destroyed a twisted Cult of the Reaper and that the team came to Greenstone to pay respects and conduct other business, without giving details.
